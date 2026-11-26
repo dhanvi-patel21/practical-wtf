@@ -1,0 +1,28 @@
+[
+    {
+        "destination": "Goa",
+        "duration": "4 Days / 3 Nights",
+        "price": "₹12,999",
+        "description": "Enjoy beaches, sunsets and exciting water activities."
+    },
+    {
+        "destination": "Manali",
+        "duration": "5 Days / 4 Nights",
+        "price": "₹15,999",
+        "description": "Explore mountains, snow and beautiful valleys."
+    },
+    
+    {
+        "destination": "Kerala",
+        "duration": "6 Days / 5 Nights",
+        "price": "₹18,999",
+        "description": "Experience backwaters, nature and traditional culture."
+    },
+    {
+        "destination": "Rajasthan",
+        "duration": "5 Days / 4 Nights",
+        "price": "₹14,999",
+        "description": "Discover forts, palaces and royal heritage."
+    }
+]
+
